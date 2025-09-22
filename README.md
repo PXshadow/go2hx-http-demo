@@ -1,5 +1,7 @@
 # go2hx http demo
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/C2aUqI7JHa8/0.jpg)](https://www.youtube.com/watch?v=C2aUqI7JHa8)
+
 The repository contains all generated files, that normally should be excluded in order to allow easier inspection of the outputted result.
 For example:
 - golibs
