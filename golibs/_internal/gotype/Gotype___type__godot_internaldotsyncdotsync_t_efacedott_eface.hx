@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotsyncdotSync_t_efacedotT_eface = go._internal.internal.reflect.GoType.named("go._internal.sync.Sync_t_eface.T_eface", [], go._internal.internal.reflect.GoType.structType([{ name : "_typ", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(unsafepointer_kind) }, optional : false }, { name : "_val", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(unsafepointer_kind) }, optional : false }]), false, { get : () -> null });

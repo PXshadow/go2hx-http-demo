@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotnetdothttpdothttptracedotHttptrace_dnsstartinfodotDNSStartInfo = go._internal.internal.reflect.GoType.named("go._internal.net.http.httptrace.Httptrace_dnsstartinfo.DNSStartInfo", [], go._internal.internal.reflect.GoType.structType([{ name : "host", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(string_kind) }, optional : false }]), false, { get : () -> null });

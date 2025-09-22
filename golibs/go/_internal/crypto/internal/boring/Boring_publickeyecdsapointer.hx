@@ -1,0 +1,2 @@
+package go._internal.crypto.internal.boring;
+@:keep @:follow @:using(go._internal.crypto.internal.boring.Boring_publickeyecdsa_static_extension.PublicKeyECDSA_static_extension) @:using(go._internal.crypto.internal.boring.Boring_publickeyecdsapointer_static_extension.PublicKeyECDSAPointer_static_extension) typedef PublicKeyECDSAPointer = go.Pointer<go._internal.crypto.internal.boring.Boring_publickeyecdsa.PublicKeyECDSA>;

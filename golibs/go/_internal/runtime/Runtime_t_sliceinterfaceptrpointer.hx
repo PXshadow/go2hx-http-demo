@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_sliceinterfaceptr_static_extension.T_sliceInterfacePtr_static_extension) @:using(go._internal.runtime.Runtime_t_sliceinterfaceptrpointer_static_extension.T_sliceInterfacePtrPointer_static_extension) typedef T_sliceInterfacePtrPointer = go.Pointer<go._internal.runtime.Runtime_t_sliceinterfaceptr.T_sliceInterfacePtr>;

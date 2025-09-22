@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_spansetspinepointer_static_extension.T_spanSetSpinePointer_static_extension) @:using(go._internal.runtime.Runtime_t_spansetspinepointerpointer_static_extension.T_spanSetSpinePointerPointer_static_extension) typedef T_spanSetSpinePointerPointer = go.Pointer<go._internal.runtime.Runtime_t_spansetspinepointer.T_spanSetSpinePointer>;

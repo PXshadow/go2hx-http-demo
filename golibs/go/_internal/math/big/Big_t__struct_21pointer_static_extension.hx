@@ -1,0 +1,14 @@
+package go._internal.math.big;
+import go._internal.errors.Errors;
+import go._internal.math.bits.Bits;
+import go._internal.math.Math;
+import go._internal.strconv.Strconv;
+import go._internal.fmt.Fmt;
+import go._internal.encoding.binary.Binary;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+import go._internal.bytes.Bytes;
+import go._internal.math.rand.Rand;
+@:keep @:allow(go._internal.math.big.Big.T__struct_21Pointer_asInterface) class T__struct_21Pointer_static_extension {
+
+}

@@ -1,0 +1,12 @@
+package go._internal.math.big;
+import go._internal.errors.Errors;
+import go._internal.math.bits.Bits;
+import go._internal.math.Math;
+import go._internal.strconv.Strconv;
+import go._internal.fmt.Fmt;
+import go._internal.encoding.binary.Binary;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+import go._internal.bytes.Bytes;
+import go._internal.math.rand.Rand;
+var _intOne : go.Ref<go._internal.math.big.Big_int_.Int_> = (go.Go.setRef((new go._internal.math.big.Big_int_.Int_(false, go._internal.math.big.Big__natone._natOne) : go._internal.math.big.Big_int_.Int_), go._internal.internal.reflect.GoType.refType({ get : () -> _internal.gotype.Gotype___type__godot_internaldotmathdotbigdotbig_int_dotint_.__type__godot_internaldotmathdotbigdotBig_int_dotInt_ })) : go.Ref<go._internal.math.big.Big_int_.Int_>);

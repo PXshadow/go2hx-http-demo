@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotcryptodotinternaldotedwards25519dotEdwards25519_t_incomparabledotT_incomparable = go._internal.internal.reflect.GoType.named("go._internal.crypto.internal.edwards25519.Edwards25519_t_incomparable.T_incomparable", [], go._internal.internal.reflect.GoType.arrayType({ get : () -> go._internal.internal.reflect.GoType.signature(false, { get : () -> [] }, { get : () -> [] }, { get : () -> go._internal.internal.reflect.GoType.invalidType }) }, 0), false, { get : () -> null });

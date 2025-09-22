@@ -1,0 +1,17 @@
+package go._internal.mime.multipart;
+import go._internal.errors.Errors;
+import go._internal.internal.godebug.Godebug;
+import go._internal.strings.Strings;
+import go._internal.bufio.Bufio;
+import go._internal.mime.quotedprintable.Quotedprintable;
+import go._internal.bytes.Bytes;
+import go._internal.io.Io;
+import go._internal.strconv.Strconv;
+import go._internal.crypto.rand.Rand;
+import go._internal.fmt.Fmt;
+import go._internal.os.Os;
+import go._internal.path.filepath.Filepath;
+import go._internal.mime.Mime;
+import go._internal.net.textproto.Textproto;
+import go._internal.sort.Sort;
+@:keep @:follow @:using(go._internal.mime.multipart.Multipart_t_stickyerrorreader_static_extension.T_stickyErrorReader_static_extension) @:using(go._internal.mime.multipart.Multipart_t_stickyerrorreaderpointer_static_extension.T_stickyErrorReaderPointer_static_extension) typedef T_stickyErrorReaderPointer = go.Pointer<go._internal.mime.multipart.Multipart_t_stickyerrorreader.T_stickyErrorReader>;

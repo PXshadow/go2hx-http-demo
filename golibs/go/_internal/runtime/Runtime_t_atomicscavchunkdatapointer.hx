@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_atomicscavchunkdata_static_extension.T_atomicScavChunkData_static_extension) @:using(go._internal.runtime.Runtime_t_atomicscavchunkdatapointer_static_extension.T_atomicScavChunkDataPointer_static_extension) typedef T_atomicScavChunkDataPointer = go.Pointer<go._internal.runtime.Runtime_t_atomicscavchunkdata.T_atomicScavChunkData>;

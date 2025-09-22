@@ -1,0 +1,4 @@
+package go._internal.internal.poll;
+import go._internal.errors.Errors;
+import go._internal.syscall.Syscall;
+var errDeadlineExceeded : go.Error = go.Go.asInterface((go.Go.setRef((new go._internal.internal.poll.Poll_deadlineexceedederror.DeadlineExceededError() : go._internal.internal.poll.Poll_deadlineexceedederror.DeadlineExceededError), go._internal.internal.reflect.GoType.refType({ get : () -> _internal.gotype.Gotype___type__godot_internaldotinternaldotpolldotpoll_deadlineexceedederrordotdeadlineexceedederror.__type__godot_internaldotinternaldotpolldotPoll_deadlineexceedederrordotDeadlineExceededError })) : go.Ref<go._internal.internal.poll.Poll_deadlineexceedederror.DeadlineExceededError>), go._internal.internal.reflect.GoType.refType({ get : () -> _internal.gotype.Gotype___type__godot_internaldotinternaldotpolldotpoll_deadlineexceedederrordotdeadlineexceedederror.__type__godot_internaldotinternaldotpolldotPoll_deadlineexceedederrordotDeadlineExceededError }));

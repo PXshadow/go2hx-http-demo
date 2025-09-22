@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotruntimedotinternaldotsysdotSys_notinheapdotNotInHeap = go._internal.internal.reflect.GoType.named("go._internal.runtime.internal.sys.Sys_notinheap.NotInHeap", [], go._internal.internal.reflect.GoType.structType([{ name : "__0", embedded : false, tag : "", type : { get : () -> _internal.gotype.Gotype___type__godot_internaldotruntimedotinternaldotsysdotsys_t_nihdott_nih.__type__godot_internaldotruntimedotinternaldotsysdotSys_t_nihdotT_nih }, optional : false }]), false, { get : () -> null });

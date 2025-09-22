@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:named @:using(go._internal.runtime.Runtime_t_goroutineprofilestateholder_static_extension.T_goroutineProfileStateHolder_static_extension) @:using(go._internal.runtime.Runtime_t_goroutineprofilestateholder_static_extension.T_goroutineProfileStateHolder_static_extension) typedef T_goroutineProfileStateHolder = go._internal.runtime.internal.atomic_.Atomic__uint32.Uint32;

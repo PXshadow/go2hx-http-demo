@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_liveuserarenachunk_static_extension.T_liveUserArenaChunk_static_extension) @:using(go._internal.runtime.Runtime_t_liveuserarenachunkpointer_static_extension.T_liveUserArenaChunkPointer_static_extension) typedef T_liveUserArenaChunkPointer = go.Pointer<go._internal.runtime.Runtime_t_liveuserarenachunk.T_liveUserArenaChunk>;

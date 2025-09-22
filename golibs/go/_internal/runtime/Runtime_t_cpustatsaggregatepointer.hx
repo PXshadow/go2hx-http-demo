@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_cpustatsaggregate_static_extension.T_cpuStatsAggregate_static_extension) @:using(go._internal.runtime.Runtime_t_cpustatsaggregatepointer_static_extension.T_cpuStatsAggregatePointer_static_extension) typedef T_cpuStatsAggregatePointer = go.Pointer<go._internal.runtime.Runtime_t_cpustatsaggregate.T_cpuStatsAggregate>;

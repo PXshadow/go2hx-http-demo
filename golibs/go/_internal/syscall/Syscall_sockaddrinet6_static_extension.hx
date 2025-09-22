@@ -1,0 +1,4 @@
+package go._internal.syscall;
+@:keep @:allow(go._internal.syscall.Syscall.SockaddrInet6_asInterface) class SockaddrInet6_static_extension {
+
+}

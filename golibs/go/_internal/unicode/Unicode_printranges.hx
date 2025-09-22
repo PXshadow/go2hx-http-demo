@@ -1,0 +1,2 @@
+package go._internal.unicode;
+var printRanges : go.Slice<go.Ref<go._internal.unicode.Unicode_rangetable.RangeTable>> = (new go.Slice<go.Ref<go._internal.unicode.Unicode_rangetable.RangeTable>>(5, 5, ...[go._internal.unicode.Unicode_l.l, go._internal.unicode.Unicode_m.m, go._internal.unicode.Unicode_n.n, go._internal.unicode.Unicode_p.p, go._internal.unicode.Unicode_s.s]) : go.Slice<go.Ref<go._internal.unicode.Unicode_rangetable.RangeTable>>);

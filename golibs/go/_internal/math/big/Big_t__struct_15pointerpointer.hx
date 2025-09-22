@@ -1,0 +1,12 @@
+package go._internal.math.big;
+import go._internal.errors.Errors;
+import go._internal.math.bits.Bits;
+import go._internal.math.Math;
+import go._internal.strconv.Strconv;
+import go._internal.fmt.Fmt;
+import go._internal.encoding.binary.Binary;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+import go._internal.bytes.Bytes;
+import go._internal.math.rand.Rand;
+@:keep @:follow @:using(go._internal.math.big.Big_t__struct_15pointer_static_extension.T__struct_15Pointer_static_extension) @:using(go._internal.math.big.Big_t__struct_15pointerpointer_static_extension.T__struct_15PointerPointer_static_extension) typedef T__struct_15PointerPointer = go.Pointer<go._internal.math.big.Big_t__struct_15pointer.T__struct_15Pointer>;

@@ -1,0 +1,2 @@
+package go._internal.internal.coverage.rtcov;
+@:keep @:follow @:using(go._internal.internal.coverage.rtcov.Rtcov_covmetablob_static_extension.CovMetaBlob_static_extension) @:using(go._internal.internal.coverage.rtcov.Rtcov_covmetablobpointer_static_extension.CovMetaBlobPointer_static_extension) typedef CovMetaBlobPointer = go.Pointer<go._internal.internal.coverage.rtcov.Rtcov_covmetablob.CovMetaBlob>;

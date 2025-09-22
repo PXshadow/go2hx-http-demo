@@ -1,0 +1,2 @@
+package go._internal.reflect;
+@:keep @:follow @:using(go._internal.reflect.Reflect_t_nonemptyinterface_static_extension.T_nonEmptyInterface_static_extension) @:using(go._internal.reflect.Reflect_t_nonemptyinterfacepointer_static_extension.T_nonEmptyInterfacePointer_static_extension) typedef T_nonEmptyInterfacePointer = go.Pointer<go._internal.reflect.Reflect_t_nonemptyinterface.T_nonEmptyInterface>;

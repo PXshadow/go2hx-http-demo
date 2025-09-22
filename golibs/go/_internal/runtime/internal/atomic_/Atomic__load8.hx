@@ -1,0 +1,5 @@
+package go._internal.runtime.internal.atomic_;
+function load8(_ptr:go.Pointer<go.GoUInt8>):go.GoUInt8 {
+        //"file:///C:/Users/conta/.go/go1.21.3/src/runtime/internal/atomic/atomic_wasm.go#L74"
+        return _ptr.value;
+    }

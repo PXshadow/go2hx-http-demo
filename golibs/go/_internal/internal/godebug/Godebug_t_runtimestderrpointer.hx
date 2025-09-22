@@ -1,0 +1,2 @@
+package go._internal.internal.godebug;
+@:keep @:follow @:using(go._internal.internal.godebug.Godebug_t_runtimestderr_static_extension.T_runtimeStderr_static_extension) @:using(go._internal.internal.godebug.Godebug_t_runtimestderrpointer_static_extension.T_runtimeStderrPointer_static_extension) typedef T_runtimeStderrPointer = go.Pointer<go._internal.internal.godebug.Godebug_t_runtimestderr.T_runtimeStderr>;

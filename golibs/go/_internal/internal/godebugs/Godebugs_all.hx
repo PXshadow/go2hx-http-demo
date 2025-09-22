@@ -1,0 +1,22 @@
+package go._internal.internal.godebugs;
+var all : go.Slice<go._internal.internal.godebugs.Godebugs_info.Info> = (new go.Slice<go._internal.internal.godebugs.Godebugs_info.Info>(20, 20, ...[
+({ name : ("execerrdot" : go.GoString), package_ : ("os/exec" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("gocachehash" : go.GoString), package_ : ("cmd/go" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("gocachetest" : go.GoString), package_ : ("cmd/go" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("gocacheverify" : go.GoString), package_ : ("cmd/go" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("http2client" : go.GoString), package_ : ("net/http" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("http2debug" : go.GoString), package_ : ("net/http" : go.GoString), opaque : true } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("http2server" : go.GoString), package_ : ("net/http" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("installgoroot" : go.GoString), package_ : ("go/build" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("jstmpllitinterp" : go.GoString), package_ : ("html/template" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("multipartmaxheaders" : go.GoString), package_ : ("mime/multipart" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("multipartmaxparts" : go.GoString), package_ : ("mime/multipart" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("multipathtcp" : go.GoString), package_ : ("net" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("netdns" : go.GoString), package_ : ("net" : go.GoString), opaque : true } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("panicnil" : go.GoString), package_ : ("runtime" : go.GoString), changed : (21 : go.GoInt), old : ("1" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("randautoseed" : go.GoString), package_ : ("math/rand" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("tarinsecurepath" : go.GoString), package_ : ("archive/tar" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("tlsmaxrsasize" : go.GoString), package_ : ("crypto/tls" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("x509sha1" : go.GoString), package_ : ("crypto/x509" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("x509usefallbackroots" : go.GoString), package_ : ("crypto/x509" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info),
+({ name : ("zipinsecurepath" : go.GoString), package_ : ("archive/zip" : go.GoString) } : go._internal.internal.godebugs.Godebugs_info.Info)].concat([for (i in 20 ... (20 > 20 ? 20 : 20 : go.GoInt).toBasic()) ({} : go._internal.internal.godebugs.Godebugs_info.Info)])) : go.Slice<go._internal.internal.godebugs.Godebugs_info.Info>);

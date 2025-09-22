@@ -1,0 +1,2 @@
+package go._internal.crypto.internal.boring;
+@:keep @:follow @:using(go._internal.crypto.internal.boring.Boring_t_randreader_static_extension.T_randReader_static_extension) @:using(go._internal.crypto.internal.boring.Boring_t_randreaderpointer_static_extension.T_randReaderPointer_static_extension) typedef T_randReaderPointer = go.Pointer<go._internal.crypto.internal.boring.Boring_t_randreader.T_randReader>;

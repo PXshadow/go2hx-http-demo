@@ -1,0 +1,2 @@
+package go._internal.internal.testlog;
+@:keep @:follow @:using(go._internal.internal.testlog.Testlog_t__struct_11_static_extension.T__struct_11_static_extension) @:using(go._internal.internal.testlog.Testlog_t__struct_11pointer_static_extension.T__struct_11Pointer_static_extension) @:using(go._internal.internal.testlog.Testlog_t__struct_11pointer_static_extension.T__struct_11Pointer_static_extension) typedef T__struct_11Pointer = go.Pointer<go._internal.internal.testlog.Testlog_t__struct_11.T__struct_11>;

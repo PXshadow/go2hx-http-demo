@@ -1,0 +1,25 @@
+package go._internal.crypto;
+import go._internal.strconv.Strconv;
+var _digestSizes : go.Slice<go.GoUInt8> = {
+        var s = new go.Slice<go.GoUInt8>(20, 0).__setNumber32__();
+        s[1] = (16 : go.GoUInt8);
+        s[2] = (16 : go.GoUInt8);
+        s[3] = (20 : go.GoUInt8);
+        s[4] = (28 : go.GoUInt8);
+        s[5] = (32 : go.GoUInt8);
+        s[6] = (48 : go.GoUInt8);
+        s[7] = (64 : go.GoUInt8);
+        s[14] = (28 : go.GoUInt8);
+        s[15] = (32 : go.GoUInt8);
+        s[10] = (28 : go.GoUInt8);
+        s[11] = (32 : go.GoUInt8);
+        s[12] = (48 : go.GoUInt8);
+        s[13] = (64 : go.GoUInt8);
+        s[8] = (36 : go.GoUInt8);
+        s[9] = (20 : go.GoUInt8);
+        s[16] = (32 : go.GoUInt8);
+        s[17] = (32 : go.GoUInt8);
+        s[18] = (48 : go.GoUInt8);
+        s[19] = (64 : go.GoUInt8);
+        s;
+    };

@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_traceallocblockptr_static_extension.T_traceAllocBlockPtr_static_extension) @:using(go._internal.runtime.Runtime_t_traceallocblockptrpointer_static_extension.T_traceAllocBlockPtrPointer_static_extension) typedef T_traceAllocBlockPtrPointer = go.Pointer<go._internal.runtime.Runtime_t_traceallocblockptr.T_traceAllocBlockPtr>;

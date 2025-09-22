@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotcryptodotinternaldotnistecdotfiatdotFiat_t_p521montgomerydomainfieldelementdotT_p521MontgomeryDomainFieldElement = go._internal.internal.reflect.GoType.named("go._internal.crypto.internal.nistec.fiat.Fiat_t_p521montgomerydomainfieldelement.T_p521MontgomeryDomainFieldElement", [], go._internal.internal.reflect.GoType.arrayType({ get : () -> go._internal.internal.reflect.GoType.basic(uint64_kind) }, 9), false, { get : () -> null });

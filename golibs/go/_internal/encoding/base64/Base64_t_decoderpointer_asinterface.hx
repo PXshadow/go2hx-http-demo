@@ -1,0 +1,13 @@
+package go._internal.encoding.base64;
+import go._internal.encoding.binary.Binary;
+import go._internal.io.Io;
+import go._internal.strconv.Strconv;
+class T_decoderPointer_asInterface {
+    public function new(__self__, __type__) {
+        this.__self__ = __self__;
+        this.__type__ = __type__;
+    }
+    public function __underlying__() return new go.AnyInterface((__type__.kind() == go._internal.internal.reflect.Reflect.KindType.pointer && !go._internal.internal.reflect.Reflect.isReflectTypeRef(__type__)) ? (__self__ : Dynamic) : (__self__.value : Dynamic), __type__);
+    var __self__ : go._internal.encoding.base64.Base64_t_decoderpointerpointer.T_decoderPointerPointer;
+    var __type__ : go._internal.internal.reflect.Reflect._Type;
+}

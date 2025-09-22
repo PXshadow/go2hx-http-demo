@@ -1,0 +1,10 @@
+package go._internal.compress.gzip;
+import go._internal.errors.Errors;
+import go._internal.encoding.binary.Binary;
+import go._internal.io.Io;
+import go._internal.fmt.Fmt;
+import go._internal.bufio.Bufio;
+import go._internal.hash.crc32.Crc32;
+import go._internal.time.Time;
+import go._internal.compress.flate.Flate;
+@:keep @:follow @:using(go._internal.compress.gzip.Gzip_header_static_extension.Header_static_extension) @:using(go._internal.compress.gzip.Gzip_headerpointer_static_extension.HeaderPointer_static_extension) typedef HeaderPointer = go.Pointer<go._internal.compress.gzip.Gzip_header.Header>;

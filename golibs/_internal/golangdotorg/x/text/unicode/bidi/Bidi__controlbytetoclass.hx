@@ -1,0 +1,20 @@
+package _internal.golangdotorg.x.text.unicode.bidi;
+import go._internal.bytes.Bytes;
+import go._internal.container.list.List;
+import go._internal.fmt.Fmt;
+import go._internal.unicode.utf8.Utf8;
+import go._internal.sort.Sort;
+import go._internal.log.Log;
+var _controlByteToClass : go.GoArray<_internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_> = {
+        var s:go.GoArray<_internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_> = new go.GoArray<_internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_>(16, 16, ...[for (i in 0 ... 16) ((0 : go.GoUInt) : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_)]);
+        s[13] = (16u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[14] = (17u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[10] = (18u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[11] = (19u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[12] = (20u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[6] = (21u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[7] = (22u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[8] = (23u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s[9] = (24u32 : _internal.golangdotorg.x.text.unicode.bidi.Bidi_class_.Class_);
+        s;
+    };

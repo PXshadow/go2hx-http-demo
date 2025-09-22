@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotcontextdotContext_cancelfuncdotCancelFunc = go._internal.internal.reflect.GoType.named("go._internal.context.Context_cancelfunc.CancelFunc", [], go._internal.internal.reflect.GoType.signature(false, { get : () -> [] }, { get : () -> [] }, { get : () -> go._internal.internal.reflect.GoType.invalidType }), false, { get : () -> null });

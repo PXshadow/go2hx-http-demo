@@ -1,0 +1,12 @@
+package go._internal.math.big;
+import go._internal.errors.Errors;
+import go._internal.math.bits.Bits;
+import go._internal.math.Math;
+import go._internal.strconv.Strconv;
+import go._internal.fmt.Fmt;
+import go._internal.encoding.binary.Binary;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+import go._internal.bytes.Bytes;
+import go._internal.math.rand.Rand;
+var __RoundingMode_index : go.GoArray<go.GoUInt8> = (new go.GoArray<go.GoUInt8>(7, 7, ...[(0 : go.GoUInt8), (13 : go.GoUInt8), (26 : go.GoUInt8), (32 : go.GoUInt8), (44 : go.GoUInt8), (57 : go.GoUInt8), (70 : go.GoUInt8)]).__setNumber32__() : go.GoArray<go.GoUInt8>);

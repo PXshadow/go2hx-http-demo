@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_specialpincounter_static_extension.T_specialPinCounter_static_extension) @:using(go._internal.runtime.Runtime_t_specialpincounterpointer_static_extension.T_specialPinCounterPointer_static_extension) typedef T_specialPinCounterPointer = go.Pointer<go._internal.runtime.Runtime_t_specialpincounter.T_specialPinCounter>;

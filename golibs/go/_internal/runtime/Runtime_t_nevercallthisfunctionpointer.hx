@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_nevercallthisfunction_static_extension.T_neverCallThisFunction_static_extension) @:using(go._internal.runtime.Runtime_t_nevercallthisfunctionpointer_static_extension.T_neverCallThisFunctionPointer_static_extension) typedef T_neverCallThisFunctionPointer = go.Pointer<go._internal.runtime.Runtime_t_nevercallthisfunction.T_neverCallThisFunction>;

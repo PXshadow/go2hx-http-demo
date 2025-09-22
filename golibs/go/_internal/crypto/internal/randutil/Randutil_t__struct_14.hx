@@ -1,0 +1,2 @@
+package go._internal.crypto.internal.randutil;
+@:local @:using(go._internal.crypto.internal.randutil.Randutil_t__struct_14_static_extension.T__struct_14_static_extension) @:using(go._internal.crypto.internal.randutil.Randutil_t__struct_14_static_extension.T__struct_14_static_extension) @:using(go._internal.crypto.internal.randutil.Randutil_t__struct_14_static_extension.T__struct_14_static_extension) typedef T__struct_14 = {};

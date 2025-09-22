@@ -1,0 +1,22 @@
+package _internal.golangdotorg.x.net.dns.dnsmessage;
+import go._internal.errors.Errors;
+var _typeNames : go.GoMap<_internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_, go.GoString> = ({
+        final x = new go.GoMap.GoIntMap<go.GoString>();
+        x.__defaultValue__ = () -> ("" : go.GoString);
+        x.set((1 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeA" : go.GoString));
+x.set((2 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeNS" : go.GoString));
+x.set((5 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeCNAME" : go.GoString));
+x.set((6 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeSOA" : go.GoString));
+x.set((12 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypePTR" : go.GoString));
+x.set((15 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeMX" : go.GoString));
+x.set((16 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeTXT" : go.GoString));
+x.set((28 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeAAAA" : go.GoString));
+x.set((33 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeSRV" : go.GoString));
+x.set((41 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeOPT" : go.GoString));
+x.set((11 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeWKS" : go.GoString));
+x.set((13 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeHINFO" : go.GoString));
+x.set((14 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeMINFO" : go.GoString));
+x.set((252 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeAXFR" : go.GoString));
+x.set((255 : _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_), ("TypeALL" : go.GoString));
+        x;
+    } : go.GoMap<_internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage_type_.Type_, go.GoString>);

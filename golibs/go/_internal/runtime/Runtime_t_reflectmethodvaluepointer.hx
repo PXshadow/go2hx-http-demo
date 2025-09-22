@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_reflectmethodvalue_static_extension.T_reflectMethodValue_static_extension) @:using(go._internal.runtime.Runtime_t_reflectmethodvaluepointer_static_extension.T_reflectMethodValuePointer_static_extension) typedef T_reflectMethodValuePointer = go.Pointer<go._internal.runtime.Runtime_t_reflectmethodvalue.T_reflectMethodValue>;

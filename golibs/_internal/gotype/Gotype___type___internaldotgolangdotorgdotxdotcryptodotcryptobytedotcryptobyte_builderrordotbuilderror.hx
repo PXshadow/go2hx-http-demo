@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type___internaldotgolangdotorgdotxdotcryptodotcryptobytedotCryptobyte_builderrordotBuildError = go._internal.internal.reflect.GoType.named("_internal.golangdotorg.x.crypto.cryptobyte.Cryptobyte_builderror.BuildError", [], go._internal.internal.reflect.GoType.structType([{ name : "err", embedded : false, tag : "", type : { get : () -> _internal.gotype.Gotype___type__godoterror.__type__godotError }, optional : false }]), false, { get : () -> null });

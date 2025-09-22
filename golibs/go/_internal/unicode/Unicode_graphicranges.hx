@@ -1,0 +1,2 @@
+package go._internal.unicode;
+var graphicRanges : go.Slice<go.Ref<go._internal.unicode.Unicode_rangetable.RangeTable>> = (new go.Slice<go.Ref<go._internal.unicode.Unicode_rangetable.RangeTable>>(6, 6, ...[go._internal.unicode.Unicode_l.l, go._internal.unicode.Unicode_m.m, go._internal.unicode.Unicode_n.n, go._internal.unicode.Unicode_p.p, go._internal.unicode.Unicode_s.s, go._internal.unicode.Unicode_zs.zs]) : go.Slice<go.Ref<go._internal.unicode.Unicode_rangetable.RangeTable>>);

@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_metricfloat64histogram_static_extension.T_metricFloat64Histogram_static_extension) @:using(go._internal.runtime.Runtime_t_metricfloat64histogrampointer_static_extension.T_metricFloat64HistogramPointer_static_extension) typedef T_metricFloat64HistogramPointer = go.Pointer<go._internal.runtime.Runtime_t_metricfloat64histogram.T_metricFloat64Histogram>;

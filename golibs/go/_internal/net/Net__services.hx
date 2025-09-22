@@ -1,0 +1,46 @@
+package go._internal.net;
+import go._internal.net.netip.Netip;
+import go._internal.internal.godebug.Godebug;
+import go._internal.os.Os;
+import go._internal.syscall.Syscall;
+import go._internal.errors.Errors;
+import go._internal.time.Time;
+import go._internal.internal.poll.Poll;
+import go._internal.sort.Sort;
+import go._internal.context.Context;
+import go._internal.internal.itoa.Itoa;
+import go._internal.internal.bytealg.Bytealg;
+import go._internal.io.fs.Fs;
+import go._internal.io.Io;
+import go._internal.sync.atomic_.Atomic_;
+import _internal.golangdotorg.x.net.dns.dnsmessage.Dnsmessage;
+import go._internal.runtime.Runtime;
+var _services : go.GoMap<go.GoString, go.GoMap<go.GoString, go.GoInt>> = ({
+        final x = new go.GoMap.GoStringMap<go.GoMap<go.GoString, go.GoInt>>();
+        x.__defaultValue__ = () -> (null : go.GoMap<go.GoString, go.GoInt>);
+        x.set(("udp" : go.GoString), ({
+            final x = new go.GoMap.GoStringMap<go.GoInt>();
+            x.__defaultValue__ = () -> (0 : go.GoInt);
+            x.set(("domain" : go.GoString), (53 : go.GoInt));
+            x;
+        } : go.GoMap<go.GoString, go.GoInt>));
+x.set(("tcp" : go.GoString), ({
+            final x = new go.GoMap.GoStringMap<go.GoInt>();
+            x.__defaultValue__ = () -> (0 : go.GoInt);
+            x.set(("ftp" : go.GoString), (21 : go.GoInt));
+x.set(("ftps" : go.GoString), (990 : go.GoInt));
+x.set(("gopher" : go.GoString), (70 : go.GoInt));
+x.set(("http" : go.GoString), (80 : go.GoInt));
+x.set(("https" : go.GoString), (443 : go.GoInt));
+x.set(("imap2" : go.GoString), (143 : go.GoInt));
+x.set(("imap3" : go.GoString), (220 : go.GoInt));
+x.set(("imaps" : go.GoString), (993 : go.GoInt));
+x.set(("pop3" : go.GoString), (110 : go.GoInt));
+x.set(("pop3s" : go.GoString), (995 : go.GoInt));
+x.set(("smtp" : go.GoString), (25 : go.GoInt));
+x.set(("ssh" : go.GoString), (22 : go.GoInt));
+x.set(("telnet" : go.GoString), (23 : go.GoInt));
+            x;
+        } : go.GoMap<go.GoString, go.GoInt>));
+        x;
+    } : go.GoMap<go.GoString, go.GoMap<go.GoString, go.GoInt>>);

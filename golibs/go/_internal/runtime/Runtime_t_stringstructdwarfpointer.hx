@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_stringstructdwarf_static_extension.T_stringStructDWARF_static_extension) @:using(go._internal.runtime.Runtime_t_stringstructdwarfpointer_static_extension.T_stringStructDWARFPointer_static_extension) typedef T_stringStructDWARFPointer = go.Pointer<go._internal.runtime.Runtime_t_stringstructdwarf.T_stringStructDWARF>;

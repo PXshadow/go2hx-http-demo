@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t__struct_32_static_extension.T__struct_32_static_extension) @:using(go._internal.runtime.Runtime_t__struct_32pointer_static_extension.T__struct_32Pointer_static_extension) @:using(go._internal.runtime.Runtime_t__struct_32pointer_static_extension.T__struct_32Pointer_static_extension) typedef T__struct_32Pointer = go.Pointer<go._internal.runtime.Runtime_t__struct_32.T__struct_32>;

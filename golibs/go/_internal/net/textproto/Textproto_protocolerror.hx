@@ -1,0 +1,10 @@
+package go._internal.net.textproto;
+import go._internal.strconv.Strconv;
+import go._internal.bytes.Bytes;
+import go._internal.errors.Errors;
+import go._internal.fmt.Fmt;
+import go._internal.bufio.Bufio;
+import go._internal.net.Net;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+@:named @:using(go._internal.net.textproto.Textproto_protocolerror_static_extension.ProtocolError_static_extension) @:using(go._internal.net.textproto.Textproto_protocolerror_static_extension.ProtocolError_static_extension) typedef ProtocolError = go.GoString;

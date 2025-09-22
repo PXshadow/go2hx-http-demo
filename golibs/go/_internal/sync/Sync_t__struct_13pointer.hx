@@ -1,0 +1,2 @@
+package go._internal.sync;
+@:keep @:follow @:using(go._internal.sync.Sync_t__struct_13_static_extension.T__struct_13_static_extension) @:using(go._internal.sync.Sync_t__struct_13pointer_static_extension.T__struct_13Pointer_static_extension) @:using(go._internal.sync.Sync_t__struct_13pointer_static_extension.T__struct_13Pointer_static_extension) typedef T__struct_13Pointer = go.Pointer<go._internal.sync.Sync_t__struct_13.T__struct_13>;

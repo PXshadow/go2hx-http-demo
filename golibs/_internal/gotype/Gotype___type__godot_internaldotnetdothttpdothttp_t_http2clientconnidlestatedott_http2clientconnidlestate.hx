@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotnetdothttpdotHttp_t_http2clientconnidlestatedotT_http2clientConnIdleState = go._internal.internal.reflect.GoType.named("go._internal.net.http.Http_t_http2clientconnidlestate.T_http2clientConnIdleState", [], go._internal.internal.reflect.GoType.structType([{ name : "_canTakeNewRequest", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(bool_kind) }, optional : false }]), false, { get : () -> null });

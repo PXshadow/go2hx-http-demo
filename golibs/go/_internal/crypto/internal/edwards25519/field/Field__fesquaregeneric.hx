@@ -1,0 +1,55 @@
+package go._internal.crypto.internal.edwards25519.field;
+import go._internal.math.bits.Bits;
+import go._internal.errors.Errors;
+import go._internal.encoding.binary.Binary;
+import go._internal.crypto.subtle.Subtle;
+function _feSquareGeneric(_v:go.Ref<go._internal.crypto.internal.edwards25519.field.Field_element.Element>, _a:go.Ref<go._internal.crypto.internal.edwards25519.field.Field_element.Element>):Void {
+        var _l0 = ((@:checkr _a ?? throw "null pointer dereference")._l0 : go.GoUInt64);
+        var _l1 = ((@:checkr _a ?? throw "null pointer dereference")._l1 : go.GoUInt64);
+        var _l2 = ((@:checkr _a ?? throw "null pointer dereference")._l2 : go.GoUInt64);
+        var _l3 = ((@:checkr _a ?? throw "null pointer dereference")._l3 : go.GoUInt64);
+        var _l4 = ((@:checkr _a ?? throw "null pointer dereference")._l4 : go.GoUInt64);
+        var _l0_2 = (_l0 * (2i64 : go.GoUInt64) : go.GoUInt64);
+        var _l1_2 = (_l1 * (2i64 : go.GoUInt64) : go.GoUInt64);
+        var _l1_38 = (_l1 * (38i64 : go.GoUInt64) : go.GoUInt64);
+        var _l2_38 = (_l2 * (38i64 : go.GoUInt64) : go.GoUInt64);
+        var _l3_38 = (_l3 * (38i64 : go.GoUInt64) : go.GoUInt64);
+        var _l3_19 = (_l3 * (19i64 : go.GoUInt64) : go.GoUInt64);
+        var _l4_19 = (_l4 * (19i64 : go.GoUInt64) : go.GoUInt64);
+        var _r0 = (go._internal.crypto.internal.edwards25519.field.Field__mul64._mul64(_l0, _l0)?.__copy__() : go._internal.crypto.internal.edwards25519.field.Field_t_uint128.T_uint128);
+        _r0 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r0?.__copy__(), _l1_38, _l4)?.__copy__();
+        _r0 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r0?.__copy__(), _l2_38, _l3)?.__copy__();
+        var _r1 = (go._internal.crypto.internal.edwards25519.field.Field__mul64._mul64(_l0_2, _l1)?.__copy__() : go._internal.crypto.internal.edwards25519.field.Field_t_uint128.T_uint128);
+        _r1 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r1?.__copy__(), _l2_38, _l4)?.__copy__();
+        _r1 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r1?.__copy__(), _l3_19, _l3)?.__copy__();
+        var _r2 = (go._internal.crypto.internal.edwards25519.field.Field__mul64._mul64(_l0_2, _l2)?.__copy__() : go._internal.crypto.internal.edwards25519.field.Field_t_uint128.T_uint128);
+        _r2 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r2?.__copy__(), _l1, _l1)?.__copy__();
+        _r2 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r2?.__copy__(), _l3_38, _l4)?.__copy__();
+        var _r3 = (go._internal.crypto.internal.edwards25519.field.Field__mul64._mul64(_l0_2, _l3)?.__copy__() : go._internal.crypto.internal.edwards25519.field.Field_t_uint128.T_uint128);
+        _r3 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r3?.__copy__(), _l1_2, _l2)?.__copy__();
+        _r3 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r3?.__copy__(), _l4_19, _l4)?.__copy__();
+        var _r4 = (go._internal.crypto.internal.edwards25519.field.Field__mul64._mul64(_l0_2, _l4)?.__copy__() : go._internal.crypto.internal.edwards25519.field.Field_t_uint128.T_uint128);
+        _r4 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r4?.__copy__(), _l1_2, _l3)?.__copy__();
+        _r4 = go._internal.crypto.internal.edwards25519.field.Field__addmul64._addMul64(_r4?.__copy__(), _l2, _l2)?.__copy__();
+        var _c0 = (go._internal.crypto.internal.edwards25519.field.Field__shiftrightby51._shiftRightBy51(_r0?.__copy__()) : go.GoUInt64);
+        var _c1 = (go._internal.crypto.internal.edwards25519.field.Field__shiftrightby51._shiftRightBy51(_r1?.__copy__()) : go.GoUInt64);
+        var _c2 = (go._internal.crypto.internal.edwards25519.field.Field__shiftrightby51._shiftRightBy51(_r2?.__copy__()) : go.GoUInt64);
+        var _c3 = (go._internal.crypto.internal.edwards25519.field.Field__shiftrightby51._shiftRightBy51(_r3?.__copy__()) : go.GoUInt64);
+        var _c4 = (go._internal.crypto.internal.edwards25519.field.Field__shiftrightby51._shiftRightBy51(_r4?.__copy__()) : go.GoUInt64);
+        var _rr0 = ((_r0._lo & (2251799813685247i64 : go.GoUInt64) : go.GoUInt64) + (_c4 * (19i64 : go.GoUInt64) : go.GoUInt64) : go.GoUInt64);
+        var _rr1 = ((_r1._lo & (2251799813685247i64 : go.GoUInt64) : go.GoUInt64) + _c0 : go.GoUInt64);
+        var _rr2 = ((_r2._lo & (2251799813685247i64 : go.GoUInt64) : go.GoUInt64) + _c1 : go.GoUInt64);
+        var _rr3 = ((_r3._lo & (2251799813685247i64 : go.GoUInt64) : go.GoUInt64) + _c2 : go.GoUInt64);
+        var _rr4 = ((_r4._lo & (2251799813685247i64 : go.GoUInt64) : go.GoUInt64) + _c3 : go.GoUInt64);
+        {
+            var __tmp__ = (new go._internal.crypto.internal.edwards25519.field.Field_element.Element(_rr0, _rr1, _rr2, _rr3, _rr4) : go._internal.crypto.internal.edwards25519.field.Field_element.Element);
+            var x = (_v : go._internal.crypto.internal.edwards25519.field.Field_element.Element);
+            x._l0 = __tmp__?._l0;
+            x._l1 = __tmp__?._l1;
+            x._l2 = __tmp__?._l2;
+            x._l3 = __tmp__?._l3;
+            x._l4 = __tmp__?._l4;
+        };
+        //"file:///C:/Users/conta/.go/go1.21.3/src/crypto/internal/edwards25519/field/fe_generic.go#L245"
+        _v._carryPropagate();
+    }

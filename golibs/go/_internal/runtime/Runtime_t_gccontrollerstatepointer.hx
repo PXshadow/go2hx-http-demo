@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_gccontrollerstate_static_extension.T_gcControllerState_static_extension) @:using(go._internal.runtime.Runtime_t_gccontrollerstatepointer_static_extension.T_gcControllerStatePointer_static_extension) typedef T_gcControllerStatePointer = go.Pointer<go._internal.runtime.Runtime_t_gccontrollerstate.T_gcControllerState>;

@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotfmtdotFmt_t_scanerrordotT_scanError = go._internal.internal.reflect.GoType.named("go._internal.fmt.Fmt_t_scanerror.T_scanError", [], go._internal.internal.reflect.GoType.structType([{ name : "_err", embedded : false, tag : "", type : { get : () -> _internal.gotype.Gotype___type__godoterror.__type__godotError }, optional : false }]), false, { get : () -> null });

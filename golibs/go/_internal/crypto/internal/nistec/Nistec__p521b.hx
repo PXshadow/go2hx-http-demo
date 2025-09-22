@@ -1,0 +1,80 @@
+package go._internal.crypto.internal.nistec;
+import go._internal.errors.Errors;
+import go._internal.crypto.subtle.Subtle;
+function _p521B():go.Ref<go._internal.crypto.internal.nistec.fiat.Fiat_p521element.P521Element> {
+        //"file:///C:/Users/conta/.go/go1.21.3/src/crypto/internal/nistec/p521.go#L114"
+        go._internal.crypto.internal.nistec.Nistec___p521bonce.__p521BOnce.do_(function():Void {
+            {
+                var __tmp__ = (go.Go.setRef(({} : go._internal.crypto.internal.nistec.fiat.Fiat_p521element.P521Element), go._internal.internal.reflect.GoType.refType({ get : () -> _internal.gotype.Gotype___type__godot_internaldotcryptodotinternaldotnistecdotfiatdotfiat_p521elementdotp521element.__type__godot_internaldotcryptodotinternaldotnistecdotfiatdotFiat_p521elementdotP521Element })) : go.Ref<go._internal.crypto.internal.nistec.fiat.Fiat_p521element.P521Element>).setBytes((new go.Slice<go.GoUInt8>(66, 66, ...[
+(0 : go.GoUInt8),
+(81 : go.GoUInt8),
+(149 : go.GoUInt8),
+(62 : go.GoUInt8),
+(185 : go.GoUInt8),
+(97 : go.GoUInt8),
+(142 : go.GoUInt8),
+(28 : go.GoUInt8),
+(154 : go.GoUInt8),
+(31 : go.GoUInt8),
+(146 : go.GoUInt8),
+(154 : go.GoUInt8),
+(33 : go.GoUInt8),
+(160 : go.GoUInt8),
+(182 : go.GoUInt8),
+(133 : go.GoUInt8),
+(64 : go.GoUInt8),
+(238 : go.GoUInt8),
+(162 : go.GoUInt8),
+(218 : go.GoUInt8),
+(114 : go.GoUInt8),
+(91 : go.GoUInt8),
+(153 : go.GoUInt8),
+(179 : go.GoUInt8),
+(21 : go.GoUInt8),
+(243 : go.GoUInt8),
+(184 : go.GoUInt8),
+(180 : go.GoUInt8),
+(137 : go.GoUInt8),
+(145 : go.GoUInt8),
+(142 : go.GoUInt8),
+(241 : go.GoUInt8),
+(9 : go.GoUInt8),
+(225 : go.GoUInt8),
+(86 : go.GoUInt8),
+(25 : go.GoUInt8),
+(57 : go.GoUInt8),
+(81 : go.GoUInt8),
+(236 : go.GoUInt8),
+(126 : go.GoUInt8),
+(147 : go.GoUInt8),
+(123 : go.GoUInt8),
+(22 : go.GoUInt8),
+(82 : go.GoUInt8),
+(192 : go.GoUInt8),
+(189 : go.GoUInt8),
+(59 : go.GoUInt8),
+(177 : go.GoUInt8),
+(191 : go.GoUInt8),
+(7 : go.GoUInt8),
+(53 : go.GoUInt8),
+(115 : go.GoUInt8),
+(223 : go.GoUInt8),
+(136 : go.GoUInt8),
+(61 : go.GoUInt8),
+(44 : go.GoUInt8),
+(52 : go.GoUInt8),
+(241 : go.GoUInt8),
+(239 : go.GoUInt8),
+(69 : go.GoUInt8),
+(31 : go.GoUInt8),
+(212 : go.GoUInt8),
+(107 : go.GoUInt8),
+(80 : go.GoUInt8),
+(63 : go.GoUInt8),
+(0 : go.GoUInt8)]).__setNumber32__() : go.Slice<go.GoUInt8>));
+                go._internal.crypto.internal.nistec.Nistec___p521b.__p521B = @:tmpset0 __tmp__._0;
+            };
+        });
+        //"file:///C:/Users/conta/.go/go1.21.3/src/crypto/internal/nistec/p521.go#L117"
+        return go._internal.crypto.internal.nistec.Nistec___p521b.__p521B;
+    }

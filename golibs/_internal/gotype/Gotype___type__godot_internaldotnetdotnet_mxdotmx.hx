@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotnetdotNet_mxdotMX = go._internal.internal.reflect.GoType.named("go._internal.net.Net_mx.MX", [], go._internal.internal.reflect.GoType.structType([{ name : "host", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(string_kind) }, optional : false }, { name : "pref", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(uint16_kind) }, optional : false }]), false, { get : () -> null });

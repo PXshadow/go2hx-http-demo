@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_gcbgmarkworkernode_static_extension.T_gcBgMarkWorkerNode_static_extension) @:using(go._internal.runtime.Runtime_t_gcbgmarkworkernodepointer_static_extension.T_gcBgMarkWorkerNodePointer_static_extension) typedef T_gcBgMarkWorkerNodePointer = go.Pointer<go._internal.runtime.Runtime_t_gcbgmarkworkernode.T_gcBgMarkWorkerNode>;

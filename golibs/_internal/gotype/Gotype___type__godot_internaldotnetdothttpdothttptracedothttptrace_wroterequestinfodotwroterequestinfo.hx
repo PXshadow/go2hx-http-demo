@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotnetdothttpdothttptracedotHttptrace_wroterequestinfodotWroteRequestInfo = go._internal.internal.reflect.GoType.named("go._internal.net.http.httptrace.Httptrace_wroterequestinfo.WroteRequestInfo", [], go._internal.internal.reflect.GoType.structType([{ name : "err", embedded : false, tag : "", type : { get : () -> _internal.gotype.Gotype___type__godoterror.__type__godotError }, optional : false }]), false, { get : () -> null });

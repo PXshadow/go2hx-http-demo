@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_gccpulimiterstate_static_extension.T_gcCPULimiterState_static_extension) @:using(go._internal.runtime.Runtime_t_gccpulimiterstatepointer_static_extension.T_gcCPULimiterStatePointer_static_extension) typedef T_gcCPULimiterStatePointer = go.Pointer<go._internal.runtime.Runtime_t_gccpulimiterstate.T_gcCPULimiterState>;

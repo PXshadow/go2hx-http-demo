@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_goroutineprofilestatepointer_static_extension.T_goroutineProfileStatePointer_static_extension) typedef T_goroutineProfileStatePointerPointer = go.Pointer<go._internal.runtime.Runtime_t_goroutineprofilestatepointer.T_goroutineProfileStatePointer>;

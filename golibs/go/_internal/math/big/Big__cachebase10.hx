@@ -1,0 +1,12 @@
+package go._internal.math.big;
+import go._internal.errors.Errors;
+import go._internal.math.bits.Bits;
+import go._internal.math.Math;
+import go._internal.strconv.Strconv;
+import go._internal.fmt.Fmt;
+import go._internal.encoding.binary.Binary;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+import go._internal.bytes.Bytes;
+import go._internal.math.rand.Rand;
+var _cacheBase10 : go._internal.math.big.Big_t__struct_16.T__struct_16 = ({ mutex : ({} : go._internal.sync.Sync_mutex.Mutex), _table : new go.GoArray<go._internal.math.big.Big_t_divisor.T_divisor>(64, 64, ...[for (i in 0 ... (64 > 64 ? 64 : 64 : go.GoInt).toBasic()) ({} : go._internal.math.big.Big_t_divisor.T_divisor)]) } : go._internal.math.big.Big_t__struct_16.T__struct_16);

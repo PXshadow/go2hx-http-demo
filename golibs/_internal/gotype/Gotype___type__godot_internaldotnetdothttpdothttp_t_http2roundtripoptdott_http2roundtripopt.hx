@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotnetdothttpdotHttp_t_http2roundtripoptdotT_http2RoundTripOpt = go._internal.internal.reflect.GoType.named("go._internal.net.http.Http_t_http2roundtripopt.T_http2RoundTripOpt", [], go._internal.internal.reflect.GoType.structType([{ name : "onlyCachedConn", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(bool_kind) }, optional : false }]), false, { get : () -> null });

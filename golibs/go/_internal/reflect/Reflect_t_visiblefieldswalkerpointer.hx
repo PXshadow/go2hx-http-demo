@@ -1,0 +1,2 @@
+package go._internal.reflect;
+@:keep @:follow @:using(go._internal.reflect.Reflect_t_visiblefieldswalker_static_extension.T_visibleFieldsWalker_static_extension) @:using(go._internal.reflect.Reflect_t_visiblefieldswalkerpointer_static_extension.T_visibleFieldsWalkerPointer_static_extension) typedef T_visibleFieldsWalkerPointer = go.Pointer<go._internal.reflect.Reflect_t_visiblefieldswalker.T_visibleFieldsWalker>;

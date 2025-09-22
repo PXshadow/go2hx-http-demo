@@ -1,0 +1,2 @@
+package go._internal.runtime.internal.atomic_;
+@:keep @:follow @:using(go._internal.runtime.internal.atomic_.Atomic__unsafepointer_static_extension.UnsafePointer_static_extension) @:using(go._internal.runtime.internal.atomic_.Atomic__unsafepointerpointer_static_extension.UnsafePointerPointer_static_extension) typedef UnsafePointerPointer = go.Pointer<go._internal.runtime.internal.atomic_.Atomic__unsafepointer.UnsafePointer>;

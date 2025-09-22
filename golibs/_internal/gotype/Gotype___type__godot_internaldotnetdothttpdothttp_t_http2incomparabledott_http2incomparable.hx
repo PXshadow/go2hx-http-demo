@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotnetdothttpdotHttp_t_http2incomparabledotT_http2incomparable = go._internal.internal.reflect.GoType.named("go._internal.net.http.Http_t_http2incomparable.T_http2incomparable", [], go._internal.internal.reflect.GoType.arrayType({ get : () -> go._internal.internal.reflect.GoType.signature(false, { get : () -> [] }, { get : () -> [] }, { get : () -> go._internal.internal.reflect.GoType.invalidType }) }, 0), false, { get : () -> null });

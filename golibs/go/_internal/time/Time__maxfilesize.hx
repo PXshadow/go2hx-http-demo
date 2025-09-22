@@ -1,0 +1,5 @@
+package go._internal.time;
+import go._internal.errors.Errors;
+import go._internal.syscall.Syscall;
+import go._internal.runtime.Runtime;
+final _maxFileSize : go.GoUInt64 = 10485760i64;

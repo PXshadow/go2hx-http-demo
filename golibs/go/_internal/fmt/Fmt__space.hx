@@ -1,0 +1,11 @@
+package go._internal.fmt;
+import go._internal.errors.Errors;
+import go._internal.sort.Sort;
+import go._internal.strconv.Strconv;
+import go._internal.unicode.utf8.Utf8;
+import go._internal.os.Os;
+import go._internal.reflect.Reflect;
+import go._internal.io.Io;
+import go._internal.internal.fmtsort.Fmtsort;
+import go._internal.math.Math;
+var _space : go.Slice<go.GoArray<go.GoUInt16>> = (new go.Slice<go.GoArray<go.GoUInt16>>(10, 10, ...[(new go.GoArray<go.GoUInt16>(2, 2, ...[(9 : go.GoUInt16), (13 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(32 : go.GoUInt16), (32 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(133 : go.GoUInt16), (133 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(160 : go.GoUInt16), (160 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(5760 : go.GoUInt16), (5760 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(8192 : go.GoUInt16), (8202 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(8232 : go.GoUInt16), (8233 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(8239 : go.GoUInt16), (8239 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(8287 : go.GoUInt16), (8287 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__(), (new go.GoArray<go.GoUInt16>(2, 2, ...[(12288 : go.GoUInt16), (12288 : go.GoUInt16)]).__setNumber32__() : go.GoArray<go.GoUInt16>)?.__copy__()].concat([for (i in 10 ... (10 > 10 ? 10 : 10 : go.GoInt).toBasic()) new go.GoArray<go.GoUInt16>(2, 2).__setNumber32__()])) : go.Slice<go.GoArray<go.GoUInt16>>);

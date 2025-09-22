@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotnetdothttpdotHttp_t_http2openstreamoptionsdotT_http2OpenStreamOptions = go._internal.internal.reflect.GoType.named("go._internal.net.http.Http_t_http2openstreamoptions.T_http2OpenStreamOptions", [], go._internal.internal.reflect.GoType.structType([{ name : "pusherID", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(uint32_kind) }, optional : false }]), false, { get : () -> null });

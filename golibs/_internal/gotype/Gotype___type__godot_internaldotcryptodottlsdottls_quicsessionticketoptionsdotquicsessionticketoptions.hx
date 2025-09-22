@@ -1,0 +1,2 @@
+package _internal.gotype;
+@:noCompletion var __type__godot_internaldotcryptodottlsdotTls_quicsessionticketoptionsdotQUICSessionTicketOptions = go._internal.internal.reflect.GoType.named("go._internal.crypto.tls.Tls_quicsessionticketoptions.QUICSessionTicketOptions", [], go._internal.internal.reflect.GoType.structType([{ name : "earlyData", embedded : false, tag : "", type : { get : () -> go._internal.internal.reflect.GoType.basic(bool_kind) }, optional : false }]), false, { get : () -> null });

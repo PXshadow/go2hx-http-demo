@@ -1,0 +1,10 @@
+package go._internal.net.textproto;
+import go._internal.strconv.Strconv;
+import go._internal.bytes.Bytes;
+import go._internal.errors.Errors;
+import go._internal.fmt.Fmt;
+import go._internal.bufio.Bufio;
+import go._internal.net.Net;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+@:keep @:follow @:using(go._internal.net.textproto.Textproto_pipeline_static_extension.Pipeline_static_extension) @:using(go._internal.net.textproto.Textproto_pipelinepointer_static_extension.PipelinePointer_static_extension) typedef PipelinePointer = go.Pointer<go._internal.net.textproto.Textproto_pipeline.Pipeline>;

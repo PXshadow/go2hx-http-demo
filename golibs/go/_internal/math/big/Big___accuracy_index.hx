@@ -1,0 +1,12 @@
+package go._internal.math.big;
+import go._internal.errors.Errors;
+import go._internal.math.bits.Bits;
+import go._internal.math.Math;
+import go._internal.strconv.Strconv;
+import go._internal.fmt.Fmt;
+import go._internal.encoding.binary.Binary;
+import go._internal.strings.Strings;
+import go._internal.io.Io;
+import go._internal.bytes.Bytes;
+import go._internal.math.rand.Rand;
+var __Accuracy_index : go.GoArray<go.GoUInt8> = (new go.GoArray<go.GoUInt8>(4, 4, ...[(0 : go.GoUInt8), (5 : go.GoUInt8), (10 : go.GoUInt8), (15 : go.GoUInt8)]).__setNumber32__() : go.GoArray<go.GoUInt8>);

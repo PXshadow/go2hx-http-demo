@@ -1,0 +1,10 @@
+package go._internal.crypto.ed25519;
+import go._internal.crypto.rand.Rand;
+import go._internal.io.Io;
+import go._internal.strconv.Strconv;
+import go._internal.crypto.sha512.Sha512;
+import go._internal.crypto.internal.edwards25519.Edwards25519;
+import go._internal.errors.Errors;
+import go._internal.bytes.Bytes;
+import go._internal.crypto.subtle.Subtle;
+@:keep @:follow @:using(go._internal.crypto.ed25519.Ed25519_options_static_extension.Options_static_extension) @:using(go._internal.crypto.ed25519.Ed25519_optionspointer_static_extension.OptionsPointer_static_extension) typedef OptionsPointer = go.Pointer<go._internal.crypto.ed25519.Ed25519_options.Options>;

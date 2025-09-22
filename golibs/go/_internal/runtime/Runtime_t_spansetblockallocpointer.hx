@@ -1,0 +1,2 @@
+package go._internal.runtime;
+@:keep @:follow @:using(go._internal.runtime.Runtime_t_spansetblockalloc_static_extension.T_spanSetBlockAlloc_static_extension) @:using(go._internal.runtime.Runtime_t_spansetblockallocpointer_static_extension.T_spanSetBlockAllocPointer_static_extension) typedef T_spanSetBlockAllocPointer = go.Pointer<go._internal.runtime.Runtime_t_spansetblockalloc.T_spanSetBlockAlloc>;

@@ -1,0 +1,7 @@
+
+{
+    "archivePath": "go2hx.$target.zip",
+    "targetConfig": {
+        "generateDocumentation": true
+    }
+}

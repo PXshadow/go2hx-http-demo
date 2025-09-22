@@ -1,0 +1,7 @@
+package go._internal.syscall;
+@:keep var __init_go2hx__ = {
+        try {
+            var __tmp__0 = go._internal.syscall.Syscall__envs._envs, __tmp__1 = go._internal.syscall.Syscall__jsprocess._jsProcess, __tmp__2 = go._internal.syscall.Syscall__jsfs._jsFS, __tmp__3 = go._internal.syscall.Syscall__constants._constants, __tmp__4 = go._internal.syscall.Syscall__uint8array._uint8Array, __tmp__5 = go._internal.syscall.Syscall__nodewronly._nodeWRONLY, __tmp__6 = go._internal.syscall.Syscall__noderdwr._nodeRDWR, __tmp__7 = go._internal.syscall.Syscall__nodecreate._nodeCREATE, __tmp__8 = go._internal.syscall.Syscall__nodetrunc._nodeTRUNC, __tmp__9 = go._internal.syscall.Syscall__nodeappend._nodeAPPEND, __tmp__10 = go._internal.syscall.Syscall__nodeexcl._nodeEXCL, __tmp__11 = go._internal.syscall.Syscall__files._files, __tmp__12 = go._internal.syscall.Syscall__signals._signals, __tmp__13 = go._internal.syscall.Syscall__errorstr._errorstr, __tmp__14 = go._internal.syscall.Syscall__erreagain._errEAGAIN, __tmp__15 = go._internal.syscall.Syscall__erreinval._errEINVAL, __tmp__16 = go._internal.syscall.Syscall__errenoent._errENOENT, __tmp__17 = go._internal.syscall.Syscall__errnobycode._errnoByCode, __tmp__18 = go._internal.syscall.Syscall___0.__0, __tmp__19 = go._internal.syscall.Syscall___1.__1, __tmp__20 = go._internal.syscall.Syscall___2.__2;
+        } catch(__exception__) if (__exception__.message != "__return__") throw __exception__;
+        true;
+    };

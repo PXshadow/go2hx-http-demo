@@ -1,0 +1,13 @@
+package go._internal.mime;
+import go._internal.errors.Errors;
+import go._internal.encoding.base64.Base64;
+import go._internal.strings.Strings;
+import go._internal.fmt.Fmt;
+import go._internal.sort.Sort;
+import go._internal.unicode.Unicode;
+import go._internal.os.Os;
+import go._internal.bufio.Bufio;
+import go._internal.bytes.Bytes;
+import go._internal.io.Io;
+import go._internal.unicode.utf8.Utf8;
+var _typeFiles : go.Slice<go.GoString> = (new go.Slice<go.GoString>(4, 4, ...[("/etc/mime.types" : go.GoString), ("/etc/apache2/mime.types" : go.GoString), ("/etc/apache/mime.types" : go.GoString), ("/etc/httpd/conf/mime.types" : go.GoString)]).__setString__() : go.Slice<go.GoString>);

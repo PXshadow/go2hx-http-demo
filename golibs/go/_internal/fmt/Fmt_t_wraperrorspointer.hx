@@ -1,0 +1,11 @@
+package go._internal.fmt;
+import go._internal.errors.Errors;
+import go._internal.sort.Sort;
+import go._internal.strconv.Strconv;
+import go._internal.unicode.utf8.Utf8;
+import go._internal.os.Os;
+import go._internal.reflect.Reflect;
+import go._internal.io.Io;
+import go._internal.internal.fmtsort.Fmtsort;
+import go._internal.math.Math;
+@:keep @:follow @:using(go._internal.fmt.Fmt_t_wraperrors_static_extension.T_wrapErrors_static_extension) @:using(go._internal.fmt.Fmt_t_wraperrorspointer_static_extension.T_wrapErrorsPointer_static_extension) typedef T_wrapErrorsPointer = go.Pointer<go._internal.fmt.Fmt_t_wraperrors.T_wrapErrors>;

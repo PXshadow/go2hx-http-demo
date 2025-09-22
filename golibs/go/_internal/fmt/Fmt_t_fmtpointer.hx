@@ -1,0 +1,11 @@
+package go._internal.fmt;
+import go._internal.errors.Errors;
+import go._internal.sort.Sort;
+import go._internal.strconv.Strconv;
+import go._internal.unicode.utf8.Utf8;
+import go._internal.os.Os;
+import go._internal.reflect.Reflect;
+import go._internal.io.Io;
+import go._internal.internal.fmtsort.Fmtsort;
+import go._internal.math.Math;
+@:keep @:follow @:using(go._internal.fmt.Fmt_t_fmt_static_extension.T_fmt_static_extension) @:using(go._internal.fmt.Fmt_t_fmtpointer_static_extension.T_fmtPointer_static_extension) typedef T_fmtPointer = go.Pointer<go._internal.fmt.Fmt_t_fmt.T_fmt>;
