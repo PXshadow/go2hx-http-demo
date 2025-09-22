@@ -15,16 +15,14 @@ The hxb ``go2hx.hl.zip`` will be used in place of the source code for faster com
 
 ## Build from source
 
-- Install go2hx
-- Run:
+- [Install go2hx](https://github.com/go2hx/go2hx?tab=readme-ov-file#installation)
+- Run the command below:
 ```sh
 haxelib run go2hx net/http --rebuild --nocache
 ```
-- Run:
 ```sh
 haxe build.hxml
 ```
-- Run:
 ```sh
 hl test.hl
 ```
