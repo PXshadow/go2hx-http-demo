@@ -26,3 +26,9 @@ haxe build.hxml
 ```sh
 hl test.hl
 ```
+
+## TODO
+
+- [ ] Proper shutdown ([context](https://pkg.go.dev/context))
+- [ ] Timeouts for sending messages ([context](https://pkg.go.dev/context))
+- [ ] Fix downloading zip or other large files getting stuck after ~300 bytes.
